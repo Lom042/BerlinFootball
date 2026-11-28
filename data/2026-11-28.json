@@ -8,7 +8,7 @@
     "league_tier": 2,
     "gender": "M",
     "matchday": "13. Spieltag",
-    "finished": false,
+    "finished": true,
     "venue": "Olympiastadion Berlin",
     "venue_address": "Olympischer Platz 3, 14053 Berlin",
     "home_team_website": "https://www.herthabsc.com",
@@ -34,7 +34,7 @@
   },
   {
     "date": "2026-11-28",
-    "time": null,
+    "time": "13:00",
     "home_team": "BSV Eintracht Mahlsdorf",
     "away_team": "FC Anker Wismar",
     "league": "OBERLIGA NORDOST",
@@ -68,7 +68,7 @@
   },
   {
     "date": "2026-11-28",
-    "time": null,
+    "time": "14:00",
     "home_team": "VfB Fortuna Biesdorf",
     "away_team": "Sp.Vg. Blau Weiß 1890 Berlin",
     "league": "BERLIN-LIGA",
@@ -85,7 +85,7 @@
   },
   {
     "date": "2026-11-28",
-    "time": null,
+    "time": "14:00",
     "home_team": "SV Empor Berlin",
     "away_team": "S.D. Croatia Berlin",
     "league": "BERLIN-LIGA",
