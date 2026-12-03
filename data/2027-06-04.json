@@ -2,23 +2,6 @@
   {
     "date": "2027-06-04",
     "time": null,
-    "home_team": "Berlin Türkspor",
-    "away_team": "TSV Mariendorf 1897",
-    "league": "BERLIN-LIGA",
-    "league_tier": 6,
-    "is_cup": false,
-    "gender": "M",
-    "matchday": "",
-    "venue": "Rasenplatz, Heckerdamm NR1",
-    "venue_address": "Heckerdamm 204, 13627 Berlin",
-    "home_team_website": "",
-    "away_team_website": "https://tsvmariendorf97.de/",
-    "source": "fussballde",
-    "source_url": "https://www.fussball.de/spiel/berlin-tuerkspor-tsv-mariendorf-1897/-/spiel/031G0H6M80000000VS5489BUVSJ4CRAP"
-  },
-  {
-    "date": "2027-06-04",
-    "time": null,
     "home_team": "1. FC Wilmersdorf",
     "away_team": "Berliner SC",
     "league": "BERLIN-LIGA",
