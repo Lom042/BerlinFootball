@@ -121,6 +121,23 @@
   {
     "date": "2027-04-04",
     "time": null,
+    "home_team": "Frohnauer SC",
+    "away_team": "SFC Stern 1900",
+    "league": "BERLIN-LIGA",
+    "league_tier": 6,
+    "is_cup": false,
+    "gender": "M",
+    "matchday": "",
+    "venue": "Kunstrasenplatz, Poloplatz KR1",
+    "venue_address": "Schönfließer Str. 13-19, 13465 Berlin",
+    "home_team_website": "https://www.frohnauersc.de/",
+    "away_team_website": "https://www.stern1900.de/",
+    "source": "fussballde",
+    "source_url": "https://www.fussball.de/spiel/frohnauer-sc-sfc-stern-1900/-/spiel/031G0H78KS000000VS5489BUVSJ4CRAP"
+  },
+  {
+    "date": "2027-04-04",
+    "time": null,
     "home_team": "Spandauer FC Veritas",
     "away_team": "Friedenauer TSC",
     "league": "LANDESLIGA STAFFEL 1",
