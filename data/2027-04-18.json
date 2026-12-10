@@ -36,23 +36,6 @@
   {
     "date": "2027-04-18",
     "time": null,
-    "home_team": "SV Sparta Lichtenberg 1911",
-    "away_team": "Tennis Borussia Berlin",
-    "league": "OBERLIGA NORDOST",
-    "league_tier": 5,
-    "is_cup": false,
-    "gender": "M",
-    "matchday": "",
-    "venue": "Rasenplatz, Paul-Kalkbrenner-Sportfeld NR1",
-    "venue_address": "Fischerstr. 15, 10317 Berlin",
-    "home_team_website": "https://sv-sparta.de/",
-    "away_team_website": "https://www.tebe.de",
-    "source": "fussballde",
-    "source_url": "https://www.fussball.de/spiel/sv-sparta-lichtenberg-1911-ev-tennis-borussia-berlin/-/spiel/031AFMR0E0000000VS5489BUVV628VP4"
-  },
-  {
-    "date": "2027-04-18",
-    "time": null,
     "home_team": "Berliner AK 07",
     "away_team": "TUS Makkabi",
     "league": "OBERLIGA NORDOST",
