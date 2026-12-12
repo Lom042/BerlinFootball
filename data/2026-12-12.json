@@ -8,7 +8,7 @@
     "league_tier": 2,
     "gender": "M",
     "matchday": "15. Spieltag",
-    "finished": false,
+    "finished": true,
     "venue": "Olympiastadion Berlin",
     "venue_address": "Olympischer Platz 3, 14053 Berlin",
     "home_team_website": "https://www.herthabsc.com",
@@ -17,7 +17,7 @@
   },
   {
     "date": "2026-12-12",
-    "time": null,
+    "time": "13:30",
     "home_team": "BSV Eintracht Mahlsdorf",
     "away_team": "SV Lichtenberg 47",
     "league": "OBERLIGA NORDOST",
@@ -34,7 +34,7 @@
   },
   {
     "date": "2026-12-12",
-    "time": null,
+    "time": "13:30",
     "home_team": "SV Sparta Lichtenberg 1911",
     "away_team": "FSV Optik Rathenow",
     "league": "OBERLIGA NORDOST",
@@ -51,7 +51,7 @@
   },
   {
     "date": "2026-12-12",
-    "time": null,
+    "time": "13:30",
     "home_team": "Füchse Berlin Reinickendorf",
     "away_team": "FC Mecklenburg Schwerin",
     "league": "OBERLIGA NORDOST",
@@ -68,7 +68,7 @@
   },
   {
     "date": "2026-12-12",
-    "time": null,
+    "time": "13:05",
     "home_team": "Sp.Vg. Blau Weiß 1890 Berlin",
     "away_team": "TSV Mariendorf 1897",
     "league": "BERLIN-LIGA",
@@ -85,7 +85,7 @@
   },
   {
     "date": "2026-12-12",
-    "time": null,
+    "time": "14:00",
     "home_team": "Viktoria Berlin",
     "away_team": "1. FC Wilmersdorf",
     "league": "BERLIN-LIGA",
@@ -102,24 +102,7 @@
   },
   {
     "date": "2026-12-12",
-    "time": null,
-    "home_team": "VfB Fortuna Biesdorf",
-    "away_team": "SC Charlottenburg",
-    "league": "BERLIN-LIGA",
-    "league_tier": 6,
-    "is_cup": false,
-    "gender": "M",
-    "matchday": "",
-    "venue": "Kunstrasenplatz, Grabensprung KR1",
-    "venue_address": "Grabensprung 56, 12683 Berlin",
-    "home_team_website": "https://www.fortuna-biesdorf.de/",
-    "away_team_website": "https://www.scc-berlin-fussball.de/",
-    "source": "fussballde",
-    "source_url": "https://www.fussball.de/spiel/vfb-fortuna-biesdorf-sc-charlottenburg/-/spiel/031G0H6E34000000VS5489BUVSJ4CRAP"
-  },
-  {
-    "date": "2026-12-12",
-    "time": null,
+    "time": "14:00",
     "home_team": "SV Empor Berlin",
     "away_team": "SF Johannisthal",
     "league": "BERLIN-LIGA",
@@ -136,7 +119,7 @@
   },
   {
     "date": "2026-12-12",
-    "time": null,
+    "time": "14:05",
     "home_team": "FC Internationale Berlin",
     "away_team": "SFC Stern 1900",
     "league": "BERLIN-LIGA",
@@ -153,7 +136,7 @@
   },
   {
     "date": "2026-12-12",
-    "time": null,
+    "time": "15:00",
     "home_team": "VSG Altglienicke II",
     "away_team": "BFC Preussen II",
     "league": "LANDESLIGA STAFFEL 1",

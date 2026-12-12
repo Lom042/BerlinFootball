@@ -2,6 +2,23 @@
   {
     "date": "2026-12-15",
     "time": null,
+    "home_team": "VfB Fortuna Biesdorf",
+    "away_team": "SC Charlottenburg",
+    "league": "BERLIN-LIGA",
+    "league_tier": 6,
+    "is_cup": false,
+    "gender": "M",
+    "matchday": "",
+    "venue": "Kunstrasenplatz, Grabensprung KR1",
+    "venue_address": "Grabensprung 56, 12683 Berlin",
+    "home_team_website": "https://www.fortuna-biesdorf.de/",
+    "away_team_website": "https://www.scc-berlin-fussball.de/",
+    "source": "fussballde",
+    "source_url": "https://www.fussball.de/spiel/vfb-fortuna-biesdorf-sc-charlottenburg/-/spiel/031G0H6E34000000VS5489BUVSJ4CRAP"
+  },
+  {
+    "date": "2026-12-15",
+    "time": null,
     "home_team": "BFC Meteor 06",
     "away_team": "SC Staaken1919",
     "league": "BERLIN-LIGA",
