@@ -69,6 +69,23 @@
   {
     "date": "2027-03-13",
     "time": null,
+    "home_team": "FC Internationale Berlin",
+    "away_team": "SC Staaken1919",
+    "league": "BERLIN-LIGA",
+    "league_tier": 6,
+    "is_cup": false,
+    "gender": "M",
+    "matchday": "",
+    "venue": "Kunstrasenplatz, Tempelhofer Weg KR1",
+    "venue_address": "Ella-Barowsky-Straße 62, 10829 Berlin",
+    "home_team_website": "https://www.inter-berlin.de/",
+    "away_team_website": "https://sc-staaken.de/",
+    "source": "fussballde",
+    "source_url": "https://www.fussball.de/spiel/fc-internationale-berlin-sc-staaken1919/-/spiel/031G0H6SU8000000VS5489BUVSJ4CRAP"
+  },
+  {
+    "date": "2027-03-13",
+    "time": null,
     "home_team": "Viktoria Berlin",
     "away_team": "SC Charlottenburg",
     "league": "BERLIN-LIGA",
