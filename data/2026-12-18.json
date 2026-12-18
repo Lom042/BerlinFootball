@@ -1,7 +1,7 @@
 [
   {
     "date": "2026-12-18",
-    "time": null,
+    "time": "19:35",
     "home_team": "SC Charlottenburg",
     "away_team": "SF Johannisthal",
     "league": "BERLIN-LIGA",
@@ -18,7 +18,7 @@
   },
   {
     "date": "2026-12-18",
-    "time": null,
+    "time": "19:30",
     "home_team": "1. FC Wilmersdorf",
     "away_team": "Spandauer Kickers",
     "league": "BERLIN-LIGA",
@@ -60,8 +60,8 @@
     "is_cup": false,
     "gender": "M",
     "matchday": "",
-    "venue": "Kunstrasenplatz, Heinz-Boock-Sportanlage KR1",
-    "venue_address": "Ungarnstraße 65, 13349 Berlin",
+    "venue": "",
+    "venue_address": "",
     "home_team_website": "https://meteor06.de/",
     "away_team_website": "https://www.blauweiss90berlin.de/",
     "source": "fussballde",
