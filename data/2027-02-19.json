@@ -1,6 +1,22 @@
 [
   {
     "date": "2027-02-19",
+    "time": "18:30",
+    "home_team": "Hertha BSC",
+    "away_team": "VfL Osnabrück",
+    "league": "BL2",
+    "league_tier": 2,
+    "gender": "M",
+    "matchday": "22. Spieltag",
+    "finished": false,
+    "venue": "Olympiastadion Berlin",
+    "venue_address": "Olympischer Platz 3, 14053 Berlin",
+    "home_team_website": "https://www.herthabsc.com",
+    "away_team_website": "",
+    "source": "openligadb"
+  },
+  {
+    "date": "2027-02-19",
     "time": null,
     "home_team": "Berlin Türkspor",
     "away_team": "VfB Fortuna Biesdorf",

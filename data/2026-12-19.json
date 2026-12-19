@@ -1,7 +1,7 @@
 [
   {
     "date": "2026-12-19",
-    "time": null,
+    "time": "13:00",
     "home_team": "BSV Eintracht Mahlsdorf",
     "away_team": "SV Siedenbollentin",
     "league": "OBERLIGA NORDOST",
@@ -18,7 +18,7 @@
   },
   {
     "date": "2026-12-19",
-    "time": null,
+    "time": "13:00",
     "home_team": "F.C. Hertha 03 Zehlendorf",
     "away_team": "FC Anker Wismar",
     "league": "OBERLIGA NORDOST",
@@ -35,7 +35,7 @@
   },
   {
     "date": "2026-12-19",
-    "time": null,
+    "time": "14:00",
     "home_team": "VfB Fortuna Biesdorf II",
     "away_team": "BSV 1892",
     "league": "LANDESLIGA STAFFEL 1",
