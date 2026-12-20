@@ -8,7 +8,7 @@
     "league_tier": 1,
     "gender": "M",
     "matchday": "14. Spieltag",
-    "finished": false,
+    "finished": true,
     "venue": "Stadion An der Alten Försterei",
     "venue_address": "Hämmerlingstraße 61, 12559 Berlin",
     "home_team_website": "https://www.fc-union-berlin.de",
@@ -34,7 +34,7 @@
   },
   {
     "date": "2026-12-20",
-    "time": null,
+    "time": "14:00",
     "home_team": "SV Sparta Lichtenberg 1911",
     "away_team": "Füchse Berlin Reinickendorf",
     "league": "OBERLIGA NORDOST",
@@ -82,23 +82,6 @@
     "away_team_website": "",
     "source": "fussballde",
     "source_url": "https://www.fussball.de/spiel/tsv-mariendorf-1897-bw-hohen-neuendorf/-/spiel/031G0H6HCG000000VS5489BUVSJ4CRAP"
-  },
-  {
-    "date": "2026-12-20",
-    "time": "14:00",
-    "home_team": "SC Staaken1919",
-    "away_team": "VfB Fortuna Biesdorf",
-    "league": "BERLIN-LIGA",
-    "league_tier": 6,
-    "is_cup": false,
-    "gender": "M",
-    "matchday": "",
-    "venue": "Kunstrasenplatz, Sportpark Staaken KR1",
-    "venue_address": "Eichholzbahn 116, 13591 Berlin",
-    "home_team_website": "https://sc-staaken.de/",
-    "away_team_website": "https://www.fortuna-biesdorf.de/",
-    "source": "fussballde",
-    "source_url": "https://www.fussball.de/spiel/sc-staaken1919-vfb-fortuna-biesdorf/-/spiel/031G0H6HHS000000VS5489BUVSJ4CRAP"
   },
   {
     "date": "2026-12-20",
@@ -153,7 +136,7 @@
   },
   {
     "date": "2026-12-20",
-    "time": null,
+    "time": "14:00",
     "home_team": "BFC Preussen II",
     "away_team": "BSV Dersim",
     "league": "LANDESLIGA STAFFEL 1",
@@ -187,7 +170,7 @@
   },
   {
     "date": "2026-12-20",
-    "time": "11:00",
+    "time": "11:05",
     "home_team": "Berliner SC II",
     "away_team": "SFC Stern 1900 U23",
     "league": "LANDESLIGA STAFFEL 2",
@@ -204,7 +187,7 @@
   },
   {
     "date": "2026-12-20",
-    "time": null,
+    "time": "13:30",
     "home_team": "Berlin Hilalspor",
     "away_team": "Weißenseer FC",
     "league": "LANDESLIGA STAFFEL 2",
